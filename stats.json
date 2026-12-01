@@ -1,12 +1,12 @@
 {
-  "epoch": 670,
+  "epoch": 671,
   "pool": {
-    "live_stake": 7306972,
+    "live_stake": 7309300,
     "delegators": 17,
     "blocks": 27
   },
   "drep": {
-    "live_stake": 3221529,
+    "live_stake": 3222318,
     "delegators": 20
   },
   "source": "AdaStat, checked hourly"
