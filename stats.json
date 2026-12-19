@@ -1,9 +1,9 @@
 {
   "epoch": 674,
   "pool": {
-    "live_stake": 7853339,
+    "live_stake": 7870907,
     "delegators": 20,
-    "blocks": 53
+    "blocks": 54
   },
   "drep": {
     "live_stake": 3484038,
