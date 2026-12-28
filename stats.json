@@ -3,11 +3,11 @@
   "pool": {
     "live_stake": 7873365,
     "delegators": 22,
-    "blocks": 72
+    "blocks": 73
   },
   "drep": {
-    "live_stake": 3486891,
+    "live_stake": 3486945,
     "delegators": 22
   },
-  "source": "Koios, checked hourly"
+  "source": "AdaStat, checked hourly"
 }
