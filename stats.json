@@ -6,8 +6,8 @@
     "blocks": 72
   },
   "drep": {
-    "live_stake": 3486865,
-    "delegators": 21
+    "live_stake": 3486891,
+    "delegators": 22
   },
-  "source": "AdaStat, checked hourly"
+  "source": "Koios, checked hourly"
 }
